@@ -4,7 +4,7 @@
 # (src/game_code.cpp), so building it needs no game files.
 
 cmake_minimum_required(VERSION 3.25)
-project(vector_evolved VERSION 1.8.0 LANGUAGES C CXX)
+project(vector_evolved VERSION 1.8.1 LANGUAGES C CXX)
 
 set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)

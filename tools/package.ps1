@@ -31,7 +31,9 @@ try {
 $name = "VectorEvolved-v$version-windows-x64"; $stage = "$out\$name"
 if (Test-Path $stage) { Remove-Item $stage -Recurse -Force }
 New-Item -ItemType Directory -Force "$stage\licenses\ReXGlue-SDK" | Out-Null
-Get-ChildItem "$build\Release" -File | Where-Object { $_.Extension -in '.exe', '.dll' } | Copy-Item -Destination $stage
+# Parts of the SDK that nothing here loads: a renderer without a picture, a second driver for controllers, a profiler.
+$unused = 'rexgpu-xenos-null.dll', 'rexhid-xinput.dll', 'TracyClient.dll'
+Get-ChildItem "$build\Release" -File | Where-Object { $_.Extension -in '.exe', '.dll' -and $_.Name -notin $unused } | Copy-Item -Destination $stage
 Copy-Item "$build\Release\compiler" $stage -Recurse
 Copy-Item "$root\recomplauncher.json", "$root\packaging\steam-background.jpg" $stage
 # Microsoft's C++ runtime, which not every PC has. Its license allows shipping these files with a program.
