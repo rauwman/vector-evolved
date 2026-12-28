@@ -12,10 +12,10 @@
 
 <a href="https://recomplauncher.com/game/geometry-wars-retro-evolved-2-online"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
 
-<a href="https://github.com/rauwman/vector-evolved/releases/latest"><img alt="Download" src="docs/images/button-download.svg" height="40"></a>
-<a href="https://gw2.rauwman.org"><img alt="Leaderboard" src="docs/images/button-leaderboard.svg" height="40"></a>
-<a href="https://discord.gg/Nes7QkP5Sp"><img alt="Discord" src="docs/images/button-discord.svg" height="40"></a>
-<a href="#help-and-community"><img alt="Report a problem" src="docs/images/button-report.svg" height="40"></a>
+[![Download](docs/images/button-download.svg)](https://github.com/rauwman/vector-evolved/releases/latest)
+[![Leaderboard](docs/images/button-leaderboard.svg)](https://gw2.rauwman.org)
+[![Discord](docs/images/button-discord.svg)](https://discord.gg/Nes7QkP5Sp)
+[![Report a problem](docs/images/button-report.svg)](https://github.com/rauwman/vector-evolved#help-and-community)
 
 ![Main menu of the game](docs/images/main-menu.webp)
 
