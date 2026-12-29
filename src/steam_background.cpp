@@ -135,7 +135,7 @@ Color LineLight(const std::array<float, 5>& v) {
 // The part of a line between two places along it, in half widths from its ends.
 Quad<5> Piece(const Line& l, const Point& from, float from_by, const Point& to, float to_by, const Color& first, float first_alpha, const Color& second, float second_alpha) {
   const Point d{l.to.x - l.from.x, l.to.y - l.from.y, l.to.z - l.from.z};
-  const float flat = std::max(std::hypot(d.x, d.y), 1e-6f), length = std::max(std::hypot(d.x, d.y, d.z), 1e-6f);
+  const float flat = std::max(std::hypot(d.x, d.y), 1e-6f), length = std::max(std::sqrt(d.x * d.x + d.y * d.y + d.z * d.z), 1e-6f);
   const auto corner = [&](const Point& p, float by, float side, const Color& c, float alpha) {
     const float along = by * l.half_width / length, across = side * l.half_width / flat;
     const Point s = Project({p.x + d.x * along - d.y * across, p.y + d.y * along + d.x * across, p.z + d.z * along});
@@ -224,7 +224,7 @@ Matrix Combine(const Matrix& first, const Matrix& second) {
   return r;
 }
 Matrix Turn(Point axis, float degrees) {
-  const float length = std::max(std::hypot(axis.x, axis.y, axis.z), 1e-6f), angle = degrees * std::numbers::pi_v<float> / 180;
+  const float length = std::max(std::sqrt(axis.x * axis.x + axis.y * axis.y + axis.z * axis.z), 1e-6f), angle = degrees * std::numbers::pi_v<float> / 180;
   const float x = axis.x / length, y = axis.y / length, z = axis.z / length, c = std::cos(angle), s = std::sin(angle), t = 1 - c;
   return {{{t * x * x + c, t * x * y + s * z, t * x * z - s * y}, {t * x * y - s * z, t * y * y + c, t * y * z + s * x}, {t * x * z + s * y, t * y * z - s * x, t * z * z + c}, {0, 0, 0}}};
 }
