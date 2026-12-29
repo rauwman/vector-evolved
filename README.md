@@ -17,7 +17,7 @@
 [![Discord](docs/images/button-discord.svg)](https://discord.gg/Nes7QkP5Sp)
 [![Report a problem](docs/images/button-report.svg)](https://github.com/rauwman/vector-evolved#help-and-community)
 
-![Main menu of the game](docs/images/main-menu.webp)
+![Launcher with quick settings and leaderboard](docs/images/launcher-home.webp)
 
 </div>
 
@@ -29,17 +29,15 @@
 <table>
 <tr>
 <td width="50%"><img src="docs/images/round.webp" alt="A round of Deadline"></td>
-<td width="50%"><img src="docs/images/game-menu.webp" alt="The menu over a paused round"></td>
-</tr>
-<tr>
-<td><img src="docs/images/launcher-home.webp" alt="Launcher with quick settings and leaderboard"></td>
-<td><img src="docs/images/launcher-leaderboard.webp" alt="Global leaderboard in the launcher"></td>
+<td width="50%"><img src="docs/images/launcher-leaderboard.webp" alt="Global leaderboard in the launcher"></td>
 </tr>
 <tr>
 <td><img src="docs/images/launcher-achievements.webp" alt="Achievements in the launcher"></td>
 <td><img src="docs/images/launcher-display.webp" alt="Display settings with HDR"></td>
 </tr>
 </table>
+
+Game graphics &copy; their respective owners.
 
 </details>
 
