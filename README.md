@@ -17,29 +17,13 @@
 [![Discord](docs/images/button-discord.svg)](https://discord.gg/Nes7QkP5Sp)
 [![Report a problem](docs/images/button-report.svg)](https://github.com/rauwman/vector-evolved#help-and-community)
 
-![Launcher with quick settings and leaderboard](docs/images/launcher-home.webp)
+![Pictures of the launcher, a round, the menu in the game, the leaderboard, the achievements and the display settings](docs/images/pictures.webp)
+
+[All pictures](docs/pictures.md)
 
 </div>
 
 **You need your own copy of the Xbox 360 game.** The download holds no game files and no game code. The first start makes the game code on your computer from your copy, which takes a moment.
-
-<details>
-<summary><b>More pictures</b></summary>
-
-<table>
-<tr>
-<td width="50%"><img src="docs/images/round.webp" alt="A round of Deadline"></td>
-<td width="50%"><img src="docs/images/launcher-leaderboard.webp" alt="Global leaderboard in the launcher"></td>
-</tr>
-<tr>
-<td><img src="docs/images/launcher-achievements.webp" alt="Achievements in the launcher"></td>
-<td><img src="docs/images/launcher-display.webp" alt="Display settings with HDR"></td>
-</tr>
-</table>
-
-Game graphics &copy; their respective owners.
-
-</details>
 
 ## What it does
 
@@ -71,9 +55,9 @@ Game graphics &copy; their respective owners.
 
 ## Start
 
-1. Download the package for your system from the [latest release](https://github.com/rauwman/vector-evolved/releases/latest).
-   - **Windows 10 or 11:** unpack the ZIP and start `vector_evolved.exe`.
-   - **Linux and Steam Deck:** put the AppImage into a folder of its own, allow it to run as a program and start it. Saves and settings go beside it.
+1. Download the package for your system from the [latest release](https://github.com/rauwman/vector-evolved/releases/latest).  
+   **Windows 10 or 11:** unpack the ZIP and start `vector_evolved.exe`.  
+   **Linux and Steam Deck:** put the AppImage into a folder of its own, allow it to run as a program and start it. Saves and settings go beside it.
 2. Open **System** and choose your copy: the package from your console or a folder with the extracted game.
 3. Press **Play**.
 
@@ -81,14 +65,10 @@ Coming from version 1.6? On Windows, versions 1.6.5 and 1.6.6 cannot update them
 
 A graphics card with Vulkan is needed; on Windows, Direct3D 12 works too. Rounds are played with a controller; the menus also work with mouse and keyboard.
 
-<table>
-<tr>
-<td align="center" width="210"><kbd>F1</kbd><br><b>Menu</b><br><sub>or press both sticks</sub></td>
-<td align="center" width="210"><kbd>F2</kbd><br><b>Frame rate</b><br><sub>show or hide</sub></td>
-<td align="center" width="210"><kbd>F7</kbd><br><b>Achievements</b><br><sub>all 12</sub></td>
-<td align="center" width="210"><kbd>F11</kbd><br><b>Full screen</b><br><sub>on or off</sub></td>
-</tr>
-</table>
+| F1 | F2 | F7 | F11 |
+|:---:|:---:|:---:|:---:|
+| **Menu** | **Frame rate** | **Achievements** | **Full screen** |
+| or press both sticks | show or hide | all 12 | on or off |
 
 ## Help and community
 
@@ -106,7 +86,7 @@ How to build it and what is where: [docs/building.md](docs/building.md).
 
 ## Credits
 
-- Geometry Wars: Retro Evolved 2 was made by Bizarre Creations. This project is not affiliated with or endorsed by the game's makers or publishers.
+- Geometry Wars: Retro Evolved 2 was made by Bizarre Creations. Game graphics © their respective owners. This project is not affiliated with or endorsed by the game's makers or publishers.
 - [ReXGlue SDK](https://github.com/rexglue/rexglue-sdk): recompiler and runtime.
 - Versions up to 1.6 were a different program, based on [saulob's PC port](https://github.com/saulob/geometry-wars-retro-evolved-2-recompiled).
 
