@@ -108,7 +108,7 @@ How to build it and what is where: [docs/building.md](docs/building.md).
 
 - Geometry Wars: Retro Evolved 2 was made by Bizarre Creations. This project is not affiliated with or endorsed by the game's makers or publishers.
 - [ReXGlue SDK](https://github.com/rexglue/rexglue-sdk): recompiler and runtime.
-- Versions up to 1.6 were a different program with its own history and credits: [geometry-wars-retro-evolved-2-online](https://github.com/rauwman/geometry-wars-retro-evolved-2-online).
+- Versions up to 1.6 were a different program, based on [saulob's PC port](https://github.com/saulob/geometry-wars-retro-evolved-2-recompiled).
 
 ## License
 
