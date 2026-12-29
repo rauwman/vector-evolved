@@ -25,7 +25,7 @@ rm -rf "$stage/program/logs"
 strip --strip-unneeded "$stage"/program/*.so* "$stage/program/vector_evolved" "$stage/program/rexglue"
 cp -L "$("${CXX:-clang++-20}" -print-file-name=libstdc++.so.6)" "$("${CXX:-clang++-20}" -print-file-name=libgcc_s.so.1)" "$stage/fallback/"
 cp packaging/linux/AppRun "$stage/AppRun"; chmod 755 "$stage/AppRun"
-cp packaging/linux/vector-evolved.desktop "$stage/"; cp packaging/icon.png "$stage/vector-evolved.png"; cp packaging/steam-background.jpg "$stage/"
+cp packaging/linux/vector-evolved.desktop "$stage/"; cp packaging/icon.png "$stage/vector-evolved.png"; cp packaging/steam-background.bin "$stage/"
 # Direct3D 12 and V-sync are for Windows only, as in our own launcher.
 python3 -c 'import json, sys
 profile = json.load(sys.stdin)

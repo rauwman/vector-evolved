@@ -621,9 +621,11 @@ void GameMenu::Steam() {
   constexpr const char* kAdded = "Restart Steam once to see the pictures.";
 #endif
   if (in_steam_ || steam_added_) return ui_.ValueRow("Steam", steam_added_ ? kAdded : nullptr, "In your library");
-  const bool busy = adding_.valid();
-  if (!ui_.ActionRow("Steam", steam_problem_.empty() ? "Adds the game to your Steam library." : steam_problem_.c_str(), busy ? "Adding..." : "Add to Steam", !busy)) return;
-  const auto add = [this] { adding_ = std::async(std::launch::async, steam::Add, host_.saves, [copy = host_.game_copy()](const char* name) { return copy.empty() ? std::string() : ReadGameFile(copy, name); }); };
+  // The pictures for Steam come from the player's copy, so it has to be there first.
+  const bool busy = adding_.valid(), ready = game_.problem.empty();
+  const char* hint = !ready ? game_.problem.c_str() : steam_problem_.empty() ? "Adds the game to your Steam library." : steam_problem_.c_str();
+  if (!ui_.ActionRow("Steam", hint, busy ? "Adding..." : "Add to Steam", ready && !busy)) return;
+  const auto add = [this] { adding_ = std::async(std::launch::async, steam::Add, host_.saves, [copy = host_.game_copy()](const char* name) { return ReadGameFile(copy, name); }); };
   if (steam::MustRestart()) Ask("Steam will restart to add the game.", "Add", add); else add();
 }
 

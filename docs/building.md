@@ -68,6 +68,7 @@ shaders. GitHub runs it on every push.
 | `src/old_version.cpp` | Takes over the saves and settings of versions up to 1.6 |
 | `src/updater.cpp` | Looks for a new version and installs it |
 | `src/steam_shortcut.cpp`, `src/steam_pictures.cpp` | Adds the game to the player's Steam library, with pictures from the player's copy |
+| `src/steam_background.cpp`, `packaging/steam-background.bin` | Draws the wide picture for Steam from places and colors, with the shapes from the player's copy |
 | `packaging/` | What the packages contain besides the program |
 | `src/replay_*`, `src/leaderboard_screen.cpp` | Recording, playing and watching rounds |
 | `src/score_boards.cpp`, `src/live_answers.cpp`, `src/online_*` | Scores, leaderboards, friends and the account on the server |

@@ -4,15 +4,16 @@
 #include <cmath>
 #include <cstdint>
 #include <fstream>
+#include <iterator>
 #include <optional>
 #include <system_error>
 #include <vector>
 
-#include <rex/logging/log_category.h>
 #include <rex/platform/file.h>
 
 #include "miniz/miniz.h"
 #include "pictures.h"
+#include "steam_background.h"
 
 namespace gw2::steam {
 namespace {
@@ -100,11 +101,14 @@ void WritePictures(const fs::path& folder, uint32_t entry, const ReadFile& read)
     if (logo) ClearBlack(*logo);
     Save(folder / (name + "_logo.png"), logo);
   }
-  // A picture of a round, taken by us. In the Linux package it lies beside the folder of the program.
-  fs::path hero = rex::platform::GetExecutableFolder() / "steam-background.jpg";
-  if (!fs::exists(hero, ec)) hero = rex::platform::GetExecutableFolder().parent_path() / "steam-background.jpg";
-  fs::copy_file(hero, folder / (name + "_hero.jpg"), fs::copy_options::skip_existing, ec);
-  if (ec) REXLOG_WARN("Steam: no background picture: {}", ec.message());
+  // Steam takes both kinds of files. Up to 1.9.0 it was a finished JPEG.
+  const fs::path hero = folder / (name + "_hero.png");
+  if (fs::exists(hero, ec) || fs::exists(folder / (name + "_hero.jpg"), ec)) return;
+  // In the Linux package the scene lies beside the folder of the program.
+  fs::path scene = rex::platform::GetExecutableFolder() / "steam-background.bin";
+  if (!fs::exists(scene, ec)) scene = rex::platform::GetExecutableFolder().parent_path() / "steam-background.bin";
+  std::ifstream file(scene, std::ios::binary);
+  Save(hero, DrawBackground({std::istreambuf_iterator<char>(file), {}}, read("Data.bin")));
 }
 
 }  // namespace gw2::steam

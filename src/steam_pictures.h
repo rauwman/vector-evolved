@@ -1,5 +1,5 @@
 #pragma once
-// The pictures Steam shows for the game. They are made on the player's computer from the pictures in the player's own copy.
+// The pictures Steam shows for the game. They are made on the player's computer from the pictures and shapes in the player's own copy.
 #include <cstdint>
 #include <filesystem>
 #include <functional>

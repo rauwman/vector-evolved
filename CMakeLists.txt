@@ -19,7 +19,7 @@ endif ()
 set(VECTOREVOLVED_HOST_SOURCES src/account_progress.cpp src/account_saves.cpp src/old_version.cpp src/saved_game.cpp src/game_code.cpp src/game_copy.cpp src/game_module.cpp src/game_hooks.cpp src/game_menu.cpp src/menu_pages.cpp src/menu_in_game.cpp src/menu_ui.cpp src/menu_keys.cpp src/menu_mouse.cpp src/menu_test.cpp src/online_account.cpp src/live_answers.cpp src/score_boards.cpp src/online_board.cpp
     src/online_client.cpp src/online_http.cpp src/replay_upload.cpp src/main_loop.cpp src/motion_smoothing.cpp
     src/replay_round.cpp src/replay_viewer.cpp src/replay_autostart.cpp src/replay_file.cpp src/pads.cpp src/draw_calls.cpp src/updater.cpp
-    src/leaderboard_screen.cpp src/player_profile.cpp src/player_names.cpp src/overlays.cpp src/graphics_cards.cpp src/picture.cpp src/pictures.cpp src/achievement_list.cpp src/vibration.cpp src/steam_shortcut.cpp src/steam_pictures.cpp
+    src/leaderboard_screen.cpp src/player_profile.cpp src/player_names.cpp src/overlays.cpp src/graphics_cards.cpp src/picture.cpp src/pictures.cpp src/achievement_list.cpp src/vibration.cpp src/steam_shortcut.cpp src/steam_pictures.cpp src/steam_background.cpp
     third_party/miniz/miniz.c)
 
 # OBJECT and never STATIC, an archive drops the REX_EXPORT symbols.
